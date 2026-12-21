@@ -1,0 +1,54 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: #242425;
+  color: #fff;
+}
+
+.header{
+  background: #5E606F;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.name{
+  font-size: clamp(24px, 7vw, 40px);
+  color: #F1F1F1;
+}
+
+span{
+  color: #0044ff;
+}
+
+.links ul{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  list-style: none;
+}
+
+@media (max-width: 768px) {
+.links ul{
+  display: block;
+  flex-direction: column;
+}
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    width: 20px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+}
+  
+} 
