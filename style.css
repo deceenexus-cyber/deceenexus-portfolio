@@ -1,54 +1,79 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body{
+body {
   background: #242425;
   color: #fff;
 }
 
-.header{
+.header {
   background: #5E606F;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 15px;
 }
 
-.name{
+.name {
   font-size: clamp(24px, 7vw, 40px);
   color: #F1F1F1;
 }
 
-span{
+span {
   color: #0044ff;
 }
 
-.links ul{
+.links nav {
+  position: relative;
+}
+
+.links ul {
   display: flex;
   flex-direction: row;
   gap: 20px;
   list-style: none;
 }
 
-@media (max-width: 768px) {
-.links ul{
-  display: block;
-  flex-direction: column;
+/* Hide the checkbox; the label acts as the menu button. */
+#menu-toggle {
+  display: none;
 }
+
 .menu-icon {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
 }
 
 .menu-icon span {
-    width: 20px;
-    height: 3px;
-    background: white;
-    border-radius: 5px;
+  width: 20px;
+  height: 3px;
+  background: white;
+  border-radius: 5px;
 }
-  
-} 
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  .links ul {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    top: calc(100% + 15px);
+    right: 0;
+    min-width: 170px;
+    padding: 15px;
+    background: #5E606F;
+  }
+
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
