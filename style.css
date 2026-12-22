@@ -37,7 +37,7 @@ span {
   list-style: none;
 }
 
-/* Hide the checkbox; the label acts as the menu button. */
+
 #menu-toggle {
   display: none;
 }
@@ -76,4 +76,13 @@ span {
   #menu-toggle:checked ~ .nav-links {
     display: flex;
   }
+  
+  .name {
+  font-size: clamp(24px, 4vw, 40px);
+  color: #F1F1F1;
+}
+
+span {
+  color: #0044ff;
+}
 }
