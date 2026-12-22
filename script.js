@@ -1,8 +1,11 @@
 const roles = [
   "Web Developer",
   "Graphics Designer",
+  "Affiliate Marketer", 
   "Creative Professional",
-  "Tech Bro"
+  "Tech Bro", 
+  "Musician", 
+  "Gamer"
 ];
 
 const typedRole = document.getElementById("typed-role");
