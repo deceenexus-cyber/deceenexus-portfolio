@@ -44,6 +44,31 @@
     <section class="placeholder-section" id="achievements"><h2>My Achievements</h2></section>
     <section class="placeholder-section" id="about"><h2>About Me</h2></section>
   </main>
-  <script src="script.js"></script>
+
+  <script>
+    const roles = ["Web Developer", "Graphics Designer", "Creative Professional", "Tech Bro"];
+    const typedRole = document.getElementById("typed-role");
+    let roleIndex = 0;
+    let characterIndex = 0;
+    let isDeleting = false;
+
+    function typeRole() {
+      const currentRole = roles[roleIndex];
+      characterIndex += isDeleting ? -1 : 1;
+      typedRole.textContent = currentRole.slice(0, characterIndex);
+
+      let delay = isDeleting ? 55 : 105;
+      if (!isDeleting && characterIndex === currentRole.length) {
+        isDeleting = true;
+        delay = 1400;
+      } else if (isDeleting && characterIndex === 0) {
+        isDeleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        delay = 350;
+      }
+      setTimeout(typeRole, delay);
+    }
+    typeRole();
+  </script>
 </body>
 </html>
