@@ -1,41 +1,49 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Decee Nexus — Web Developer, Graphics Designer and Creative Professional.">
   <link rel="stylesheet" href="style.css">
-  <title>DECEE NEXUS PORTFOLIO</title>
+  <title>Decee Nexus | Portfolio</title>
 </head>
-
 <body>
   <header class="header">
-    <div class="name">
-     <h1>
-        Decee <span>Nexus</span>
-     </h1>
-    </div>
-    
-    <div class="links ">
-      <nav>
-        <label for="menu-toggle" class="menu-icon" >
-        <span></span>
-        <span></span>
-        <span></span>
+    <div class="name"><h1>Decee <span class="brand-accent">Nexus</span></h1></div>
+    <div class="links">
+      <nav aria-label="Main navigation">
+        <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
         </label>
-        <input type="checkbox" name="" id="menu-toggle">
-        
+        <input type="checkbox" id="menu-toggle">
         <ul class="nav-links">
-          <li>Home</li>
-          <li>Services</li>
-          <li>Achievements</li>
-          <li>About</li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#about">About</a></li>
         </ul>
-        
-        
       </nav>
     </div>
   </header>
-</body>
 
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h2>Hi, I'm <span class="hero-name">Decee Nexus</span></h2>
+        <h3 class="role-line">And I'm a <span id="typed-role" aria-live="polite"></span></h3>
+        <p class="hero-description">I build for the web, create visual designs, and turn ideas into meaningful digital experiences.</p>
+        <a class="hero-button" href="#about">Discover More</a>
+      </div>
+      <div class="hero-image">
+        <img src="profile.jpg" alt="Portrait of Decee Nexus">
+      </div>
+    </section>
+
+    <section class="placeholder-section" id="services"><h2>My Services</h2></section>
+    <section class="placeholder-section" id="achievements"><h2>My Achievements</h2></section>
+    <section class="placeholder-section" id="about"><h2>About Me</h2></section>
+  </main>
+  <script src="script.js"></script>
+</body>
 </html>
