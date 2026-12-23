@@ -333,3 +333,118 @@ body {
   margin: 0 auto 15px;
 }
 }
+
+
+/* Tools Used section */
+.tools-section {
+  padding: 80px 8%;
+  background: #17191f;
+  border-top: 1px solid #303541;
+  text-align: center;
+}
+
+.tools-heading {
+  max-width: 650px;
+  margin: 0 auto 38px;
+}
+
+.tools-eyebrow {
+  margin-bottom: 8px;
+  color: #168cff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.tools-heading h2 {
+  margin-bottom: 10px;
+  font-size: clamp(28px, 4vw, 38px);
+  color: #f5f7ff;
+}
+
+.tools-heading h2 span {
+  color: #168cff;
+}
+
+.tools-intro {
+  color: #c4c9d4;
+  font-size: 15px;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tool-card {
+  min-height: 145px;
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #20232c;
+  border: 1px solid #303b4c;
+  border-radius: 12px;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tool-card:hover {
+  transform: translateY(-5px);
+  border-color: #168cff;
+  box-shadow: 0 8px 24px rgba(22, 140, 255, 0.12);
+}
+
+.tool-logo,
+.tool-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: contain;
+}
+
+.tool-icon svg {
+  width: 44px;
+  height: 44px;
+  color: #8fc8ff;
+  stroke-width: 1.7;
+}
+
+.tool-card h3 {
+  color: #f5f7ff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .tools-section {
+    padding: 60px 6%;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .tool-card {
+    min-height: 130px;
+    padding: 18px 10px;
+  }
+
+  .tool-logo,
+  .tool-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .tool-icon svg {
+    width: 40px;
+    height: 40px;
+  }
+}
