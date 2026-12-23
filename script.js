@@ -40,3 +40,5 @@ function typeRole() {
 }
 
 typeRole();
+
+lucide.createIcons();

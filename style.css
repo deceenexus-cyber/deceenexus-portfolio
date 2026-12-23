@@ -277,6 +277,7 @@ body {
   font-size: 20px;
   line-height: 1.3;
   color: #ffffff;
+  text-align: center;
 }
 
 .service-card p {
@@ -304,10 +305,31 @@ body {
   border-radius: 10px;
 }
 
+.service-card svg{
+  display: block;
+  margin: 0 auto 15px;
+}
+
 @media (max-width: 480px) {
   .service-card {
     flex-basis: min(280px, 82vw);
     min-height: 260px;
     padding: 20px;
   }
+  
+ .all-card {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  overflow-x: auto;
+  padding: 12px 2px 22px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.service-card svg{
+  display: block;
+  margin: 0 auto 15px;
+}
 }
