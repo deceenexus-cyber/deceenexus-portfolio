@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# Allow search and answer engines to crawl public pages.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Do not grant model-training crawlers access by this file.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://deceenexus.name.ng/sitemap.xml
