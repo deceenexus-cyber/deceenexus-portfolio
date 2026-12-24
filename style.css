@@ -599,3 +599,251 @@ body {
     line-height: 1.8;
   }
 }
+
+
+/* Contact section */
+.contact-section {
+  padding: clamp(60px, 7vw, 96px) 8%;
+  background: #17191f;
+  border-top: 1px solid #303541;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-heading {
+  max-width: 650px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.contact-eyebrow {
+  margin-bottom: 8px;
+  color: #168cff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.contact-heading h2 {
+  margin-bottom: 12px;
+  color: #f5f7ff;
+  font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.2;
+}
+
+.contact-heading h2 span {
+  color: #168cff;
+}
+
+.contact-heading > p:last-child,
+.contact-social > p {
+  color: #c4c9d4;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.75fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.contact-form,
+.contact-social {
+  min-width: 0;
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid #303b4c;
+  border-radius: 14px;
+  background: #20232c;
+}
+
+.contact-form h3,
+.contact-social h3 {
+  margin-bottom: 22px;
+  color: #f5f7ff;
+  font-size: 22px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.contact-field label {
+  color: #e4eaf5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.contact-field label span {
+  color: #929baa;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #3a4352;
+  border-radius: 7px;
+  outline: none;
+  background: #17191f;
+  color: #f5f7ff;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: #7f8999;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: #168cff;
+  box-shadow: 0 0 0 3px rgba(22, 140, 255, 0.12);
+}
+
+.contact-field textarea {
+  min-height: 145px;
+  resize: vertical;
+}
+
+.contact-honeypot {
+  position: absolute !important;
+  left: -5000px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+}
+
+.contact-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px 20px;
+  border: 1px solid #168cff;
+  border-radius: 7px;
+  background: #087cf0;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.contact-submit:hover {
+  background: #0066ce;
+  transform: translateY(-2px);
+}
+
+.contact-submit svg {
+  width: 17px;
+  height: 17px;
+}
+
+.contact-form-note {
+  margin-top: 12px;
+  color: #929baa;
+  font-size: 12px;
+  text-align: center;
+}
+
+.contact-social > p {
+  margin-top: -10px;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #394252;
+  border-radius: 9px;
+  background: #17191f;
+  color: #f5f7ff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+  border-color: #168cff;
+  background: #242b37;
+}
+
+.social-link > svg:first-child {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 auto;
+}
+
+.social-link span {
+  flex: 1;
+}
+
+.social-link .social-arrow {
+  width: 16px;
+  height: 16px;
+  color: #929baa;
+}
+
+.whatsapp-link > svg:first-child { color: #25D366; }
+.facebook-link > svg:first-child { color: #1877F2; }
+.tiktok-link > svg:first-child { color: #f5f7ff; }
+
+@media (max-width: 760px) {
+  .contact-section {
+    padding: 60px 7%;
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .contact-social {
+    text-align: center;
+  }
+
+  .social-links {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 52px 6%;
+  }
+
+  .contact-form,
+  .contact-social {
+    padding: 20px 16px;
+  }
+}
