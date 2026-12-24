@@ -770,51 +770,43 @@ body {
 
 .social-links {
   display: flex;
-  flex-direction: column;
-  gap: 12px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
 }
 
 .social-link {
-  display: flex;
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
   align-items: center;
-  gap: 13px;
-  min-width: 0;
-  padding: 13px 14px;
+  justify-content: center;
+  padding: 0;
   border: 1px solid #394252;
-  border-radius: 9px;
+  border-radius: 50%;
   background: #17191f;
   color: #f5f7ff;
-  font-size: 14px;
-  font-weight: 600;
   text-decoration: none;
   transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
 .social-link:hover {
-  transform: translateY(-2px);
+  transform: translateY(-4px);
   border-color: #168cff;
   background: #242b37;
 }
 
-.social-link > svg:first-child {
-  width: 21px;
-  height: 21px;
+.social-link > svg,
+.social-link > i {
+  width: 22px;
+  height: 22px;
   flex: 0 0 auto;
 }
 
-.social-link span {
-  flex: 1;
-}
-
-.social-link .social-arrow {
-  width: 16px;
-  height: 16px;
-  color: #929baa;
-}
-
-.whatsapp-link > svg:first-child { color: #25D366; }
-.facebook-link > svg:first-child { color: #1877F2; }
-.tiktok-link > svg:first-child { color: #f5f7ff; }
+.whatsapp-link > svg { color: #25D366; }
+.facebook-link > svg { color: #1877F2; }
+.tiktok-link > svg { color: #f5f7ff; }
 
 @media (max-width: 760px) {
   .contact-section {
