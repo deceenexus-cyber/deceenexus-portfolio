@@ -804,6 +804,14 @@ body {
   flex: 0 0 auto;
 }
 
+.social-brand-icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+
 .whatsapp-link > svg { color: #25D366; }
 .facebook-link > svg { color: #1877F2; }
 .tiktok-link > svg { color: #f5f7ff; }
