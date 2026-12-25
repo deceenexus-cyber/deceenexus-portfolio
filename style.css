@@ -194,6 +194,12 @@ body {
     opacity: 0;
   }
 
+  #menu-toggle:focus-visible + .menu-icon {
+    outline: 2px solid #168cff;
+    outline-offset: 5px;
+    border-radius: 3px;
+  }
+
   .nav-links {
     display: none;
     position: absolute;
