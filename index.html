@@ -61,10 +61,10 @@
   <header class="header">
     <a class="name" href="#home">Decee <span class="brand-accent">Nexus</span></a>
     <nav class="links" aria-label="Main navigation">
-      <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation">
+      <label for="menu-toggle" class="menu-icon" aria-hidden="true">
         <span></span><span></span><span></span>
       </label>
-      <input type="checkbox" id="menu-toggle">
+      <input type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu">
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#services">Services</a></li>
@@ -161,8 +161,6 @@
         </p>
        </div>
        
-       
-       
        <div class="service-card">
          <i data-lucide="presentation"></i>
         <h3>
@@ -243,7 +241,6 @@
           <img src="Me.webp" alt="Portrait of Decee Nexus" loading="lazy" decoding="async">
         </div>
         
-
         <div class="about-content">
           <p class="about-eyebrow">GET TO KNOW ME</p>
           <h2>About <span>Me</span></h2>
@@ -271,7 +268,7 @@
           <form class="contact-form" action="https://formsubmit.co/deceenexus@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="New portfolio enquiry — Decee Nexus">
             <input type="hidden" name="_template" value="table">
-            <input type="text" name="_honey" class="contact-honeypot" tabindex="-1" autocomplete="off">
+            <input type="text" name="_honey" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
             <h3>Get in Touch</h3>
 
