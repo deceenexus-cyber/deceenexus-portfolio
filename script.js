@@ -38,3 +38,20 @@ function typeRole() {
 typeRole();
 
 lucide.createIcons();
+
+// Keep the mobile navigation state accessible and close the menu after a section is selected.
+const menuToggle = document.getElementById("menu-toggle");
+const navigationLinks = document.querySelectorAll(".nav-links a");
+
+if (menuToggle) {
+  menuToggle.addEventListener("change", () => {
+    menuToggle.setAttribute("aria-expanded", String(menuToggle.checked));
+  });
+
+  navigationLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      menuToggle.checked = false;
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
