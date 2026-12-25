@@ -25,5 +25,3 @@ User-agent: CCBot
 Disallow: /
 
 Sitemap: https://deceenexus.name.ng/sitemap.xml
-
-# Cloudflare automatic deployment verification test.
