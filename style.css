@@ -132,14 +132,15 @@ body {
   flex: 0 1 390px;
   width: 100%;
   max-width: 390px;
+  aspect-ratio: 1 / 1;
 }
 
 .hero-image img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: 100%;
   object-fit: cover;
-  border-radius: 100%;
+  border-radius: 50%;
   border: 2px solid #168cff;
 }
 
@@ -233,6 +234,8 @@ body {
   .hero-image {
     flex: none;
     width: min(100%, 340px);
+    max-width: 340px;
+    aspect-ratio: 1 / 1;
   }
 }
 
